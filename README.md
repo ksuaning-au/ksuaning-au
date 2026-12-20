@@ -53,7 +53,7 @@ AI that collects and analyses data on the Australian property market.
 
 <img src="assets/pontec_consulting_rounded.png" alt="Pontec Consulting" width="56" align="left" />
 
-#### [Pontec Consulting](https://pontec.au)
+#### [Pontec Consulting](https://consult.pontec.au)
 Software consulting, and the company my IoT devices are developed under.
 
 <br clear="left" />
